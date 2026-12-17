@@ -1,0 +1,14 @@
+# Python 3.14.1 / Windows x64 (validated 2026-12-17)
+PySide6-Essentials==6.10.2
+shiboken6==6.10.2
+bleak==1.1.1
+winrt-runtime==4.2.1
+winrt-Windows.Devices.Bluetooth==4!10.0.28000.3231
+winrt-Windows.Devices.Bluetooth.Advertisement==4!10.0.28000.3231
+winrt-Windows.Devices.Bluetooth.GenericAttributeProfile==4!10.0.28000.3231
+winrt-Windows.Devices.Enumeration==4!10.0.28000.3231
+winrt-Windows.Foundation==4!10.0.28000.3231
+winrt-Windows.Foundation.Collections==4!10.0.28000.3231
+winrt-Windows.Storage.Streams==4!10.0.28000.3231
+numpy==2.4.4
+Pillow==12.2.0

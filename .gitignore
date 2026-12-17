@@ -1,0 +1,38 @@
+# Python caches / local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# Local build outputs (created afresh by scripts/build_windows.ps1)
+/build/
+/dist/
+*.spec
+
+# Development, reverse-engineering and vendored toolchains
+/analysis/
+/tools/
+/.pip-cache/
+/.tmp/
+/.runtime_tasks/
+*.log
+
+# Private / third-party source material - never commit
+/app-release*.apk
+*.apk
+/图片*.jpg
+/图片*.jpeg
+/标签.txt
+
+# Local environment and editor files
+.env
+.env.*
+*.pem
+*.key
+.idea/
+.vscode/
+Thumbs.db
+Desktop.ini
